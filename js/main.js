@@ -442,4 +442,17 @@
       } finally { btn.classList.remove("is-loading"); btn.innerHTML = label; }
     });
   }
+
+  /* ---------- Services: alternating feature rows play in as they enter ---------- */
+  const svFeats = $$("[data-feat]");
+  if (svFeats.length) {
+    if (reduce || !("IntersectionObserver" in window)) svFeats.forEach((f) => f.classList.add("in"));
+    else {
+      document.documentElement.classList.add("sv-ready");
+      const svIO = new IntersectionObserver((es) => es.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add("in"); svIO.unobserve(e.target); }
+      }), { threshold: 0.2, rootMargin: "0px 0px -8% 0px" });
+      svFeats.forEach((f) => svIO.observe(f));
+    }
+  }
 })();

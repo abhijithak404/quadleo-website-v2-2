@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261216">
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -370,11 +370,23 @@
 <main id="main">
 
   <section class="page-hero" aria-labelledby="page-title">
-    <div class="float-tiles" aria-hidden="true">
-      <div style="left:9%;top:26%"><div class="bob" style="--b:0"><div class="tile tile--amber"><i class="fa-solid fa-lightbulb"></i></div></div></div>
-      <div style="left:15%;top:62%"><div class="bob" style="--b:2"><div class="tile tile--sky"><i class="fa-solid fa-mobile-screen"></i></div></div></div>
-      <div style="right:10%;top:24%"><div class="bob" style="--b:1"><div class="tile tile--coral"><i class="fa-solid fa-cloud"></i></div></div></div>
-      <div style="right:14%;top:60%"><div class="bob" style="--b:3"><div class="tile tile--white"><i class="fa-solid fa-code"></i></div></div></div>
+    <div class="float-tiles fw-set" aria-hidden="true">
+      <div style="left:4%;top:20%"><div class="bob" style="--b:0"><div class="fw fw--tilt-l">
+        <div class="fw-head"><span class="fw-ic fw-ic--grad"><i class="fa-solid fa-wand-magic-sparkles"></i></span><b>AI assistant</b><i class="fw-live"></i></div>
+        <div class="fw-bub fw-bub--me">Is my bill paid?</div><div class="fw-bub">Yes, paid on 2 Dec ✓</div>
+      </div></div></div>
+      <div style="left:9%;top:62%"><div class="bob" style="--b:2"><div class="fw fw--note">
+        <span class="fw-ic fw-ic--pink"><i class="fa-solid fa-bag-shopping"></i></span><div><b>New order #2048</b><small>₹1,240 · just now</small></div>
+      </div></div></div>
+      <div style="right:4%;top:18%"><div class="bob" style="--b:1"><div class="fw fw--tilt-r">
+        <div class="fw-head"><span class="fw-ic fw-ic--purple"><i class="fa-solid fa-cloud"></i></span><b>Uptime</b><strong class="fw-big">99.9%</strong></div>
+        <div class="fw-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div></div></div>
+      <div style="right:9%;top:60%"><div class="bob" style="--b:3"><div class="fw fw--code">
+        <span class="fw-dots"><i></i><i></i><i></i></span>
+        <code><span class="k">const</span> site = <span class="f">build</span>(<span class="s">'fast'</span>)</code>
+        <code><span class="k">await</span> site.<span class="f">launch</span>()<span class="fw-caret"></span></code>
+      </div></div></div>
     </div>
     <div class="wrap">
       <div class="hero-copy">
@@ -655,6 +667,6 @@
 
 <a class="wa-float" href="https://wa.me/917012733393?text=Hi%20Quadleo%2C%20I%27d%20like%20to%20discuss%20a%20project" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
 
-<script src="js/main.js" defer></script>
+<script src="js/main.js?v=20261216" defer></script>
 </body>
 </html>
