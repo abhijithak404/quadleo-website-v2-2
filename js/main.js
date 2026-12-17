@@ -455,4 +455,34 @@
       svFeats.forEach((f) => svIO.observe(f));
     }
   }
+
+  /* ---------- Home products: pinned 3D card row ---------- */
+  const pfSec = $("[data-pflow]");
+  if (pfSec) {
+    const pfTrack = $("[data-pflow-track]", pfSec), pfBar = $("[data-pflow-bar]", pfSec);
+    const pfCards = $$(".pfc", pfSec);
+    const pfOn = () => window.innerWidth >= 1000 && !reduce;
+    const cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+    let pfQueued = false;
+    const pfDraw = () => {
+      pfQueued = false;
+      if (!pfOn()) { pfTrack.style.transform = ""; pfCards.forEach((c) => { c.style.transform = c.style.opacity = c.style.zIndex = ""; }); return; }
+      const vw = window.innerWidth, vh = window.innerHeight, r = pfSec.getBoundingClientRect();
+      if (r.bottom < -50 || r.top > vh + 50) return;
+      const p = cl(-r.top / (r.height - vh));
+      const tx = -p * (pfTrack.scrollWidth - vw);
+      pfTrack.style.transform = `translate3d(${tx}px,0,0)`;
+      if (pfBar) pfBar.style.transform = `scaleX(${p})`;
+      pfCards.forEach((c) => {
+        const d = cl((c.offsetLeft + c.offsetWidth / 2 + tx - vw / 2) / (vw / 2), -1.6, 1.6), ad = Math.abs(d);
+        c.style.transform = `translateZ(${-ad * 220}px) rotateY(${-d * 38}deg) translateY(${ad * 18}px)`;
+        c.style.opacity = cl(1.25 - ad * 0.5, 0.35, 1).toFixed(3);
+        c.style.zIndex = 10 - Math.round(ad * 5);
+      });
+    };
+    const pfQueue = () => { if (!pfQueued) { pfQueued = true; requestAnimationFrame(pfDraw); } };
+    window.addEventListener("scroll", pfQueue, { passive: true });
+    window.addEventListener("resize", pfQueue);
+    pfDraw();
+  }
 })();

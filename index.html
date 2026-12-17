@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="css/style.css?v=20261216">
+  <link rel="stylesheet" href="css/style.css?v=20261217">
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -803,48 +803,56 @@
   </section>
 
   <!-- PRODUCTS (compact) -->
-  <section class="section section--soft" id="products" aria-labelledby="products-title">
-    <div class="wrap">
-      <div class="section-head section-head--split">
-        <div style="display:grid;gap:18px">
+  <section class="pflow-sec" id="products" aria-labelledby="products-title" data-pflow>
+    <div class="pflow-pin">
+      <div class="wrap pflow-head">
+        <div class="pflow-title">
           <span class="eyebrow" data-reveal>Our own products</span>
-          <h2 class="h2" id="products-title" data-split>Products we build <span class="serif">and run ourselves.</span></h2>
+          <h2 class="h2" id="products-title" data-split>Products we build <span class="serif accent">and run ourselves.</span></h2>
         </div>
-        <p class="lead" data-reveal style="--d:200">Running our own SaaS keeps us honest: the billing, uptime and support problems you'll face, we solve for our own customers first.</p>
+        <div class="pflow-side" data-reveal style="--d:200">
+          <p>Running our own SaaS keeps us honest: the billing, uptime and support problems you'll face, we solve for our own customers first.</p>
+          <a class="pflow-more" href="products.html">See all product details</a>
+        </div>
       </div>
-      <div class="pmini-grid">
-        <article class="pmini" data-reveal style="--d:0">
-          <a class="pmini-cover" href="products.html#billerq" aria-label="BillerQ: product details"></a>
-          <div class="pmini-media"><img src="assets/product-billerq.webp" alt="" loading="lazy"></div>
-          <small>Billing &amp; CRM</small><h3>BillerQ</h3><p>Billing, collections and complaints for subscription businesses.</p>
-          <a class="link pmini-site" href="https://billerq.com/" target="_blank" rel="noopener">billerq.com <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </article>
-        <article class="pmini" data-reveal style="--d:70">
-          <a class="pmini-cover" href="products.html#2ndvahan" aria-label="2ndVahan: product details"></a>
-          <div class="pmini-media"><img src="assets/product-2ndvahan.webp" alt="" loading="lazy"></div>
-          <small>Automotive SaaS</small><h3>2ndVahan</h3><p>Stock, leads, sales and documents for used-vehicle dealers.</p>
-          <a class="link pmini-site" href="https://2ndvahan.com/" target="_blank" rel="noopener">2ndvahan.com <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </article>
-        <article class="pmini" data-reveal style="--d:140">
-          <a class="pmini-cover" href="products.html#cablenine" aria-label="Cablenine: product details"></a>
-          <div class="pmini-media"><div class="pc-ui"><div class="mini-phone"><b>Cablenine</b><span class="mp-amt">₹350</span><span class="mp-sub">Ward 12 · Box 4471</span><span class="mp-btn">Collect &amp; print</span></div></div></div>
-          <small>Cable TV billing</small><h3>Cablenine</h3><p>Spot billing and collections for local cable operators.</p>
-          <a class="link pmini-site" href="https://cablenine.com/" target="_blank" rel="noopener">cablenine.com <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </article>
-        <article class="pmini" data-reveal style="--d:210">
-          <a class="pmini-cover" href="products.html#healthcare-hr" aria-label="Healthcare HR: product details"></a>
-          <div class="pmini-media"><img src="assets/product-healthcare-hr.webp" alt="" loading="lazy"></div>
-          <small>HealthTech</small><h3>Healthcare HR</h3><p>Staffing, compliance and timesheets for healthcare agencies.</p>
-          <span class="link" aria-hidden="true">Details <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-        </article>
-        <article class="pmini" data-reveal style="--d:280">
-          <a class="pmini-cover" href="products.html#event-ticketing" aria-label="4Tikets: product details"></a>
-          <div class="pmini-media pmini-media--web"><div class="webmock"><div class="webmock-bar"><i></i><i></i><i></i><span>4tikets.com</span></div><img src="assets/product-4tikets.jpg" alt="" width="1200" height="658" loading="lazy"></div></div>
-          <small>Event ticketing</small><h3>4Tikets</h3><p>Create events, sell tickets online and scan passes at the gate.</p>
-          <a class="link pmini-site" href="https://4tikets.com/" target="_blank" rel="noopener">4tikets.com <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </article>
+
+      <div class="pflow">
+        <div class="pflow-track" data-pflow-track>
+          <a class="pfc" href="https://billerq.com/" target="_blank" rel="noopener">
+            <div class="pfc-media"><img src="assets/product-billerq.webp" alt="BillerQ dashboard" loading="lazy"></div>
+            <div class="pfc-body"><small>Billing &amp; CRM</small><h3>BillerQ</h3><p>Billing, collections and complaints for subscription businesses.</p><span class="pfc-go">billerq.com ↗</span></div>
+          </a>
+          <a class="pfc" href="https://2ndvahan.com/" target="_blank" rel="noopener">
+            <div class="pfc-media"><img src="assets/product-2ndvahan.webp" alt="2ndVahan dealer management" loading="lazy"></div>
+            <div class="pfc-body"><small>Automotive SaaS</small><h3>2ndVahan</h3><p>Stock, leads, sales and documents for used-vehicle dealers.</p><span class="pfc-go">2ndvahan.com ↗</span></div>
+          </a>
+          <a class="pfc" href="https://cablenine.com/" target="_blank" rel="noopener">
+            <div class="pfc-media pfc-media--phone">
+              <div class="pfc-phone">
+                <div class="pfc-notch"></div>
+                <div class="pfc-screen">
+                  <small>Ward 12 · Box 4471</small>
+                  <b class="pfc-amt">₹350</b>
+                  <span class="pfc-pack">Gold pack · December</span>
+                  <dl><dt>Previous due</dt><dd>₹0</dd><dt>Paid 02 Nov</dt><dd>UPI</dd></dl>
+                  <span class="pfc-btn">Collect &amp; print receipt</span>
+                  <span class="pfc-ok">✓ Receipt sent on WhatsApp</span>
+                </div>
+              </div>
+            </div>
+            <div class="pfc-body"><small>Cable TV billing</small><h3>Cablenine</h3><p>Spot billing and collections for local cable operators.</p><span class="pfc-go">cablenine.com ↗</span></div>
+          </a>
+          <a class="pfc" href="products.html#healthcare-hr">
+            <div class="pfc-media"><img src="assets/product-healthcare-hr.webp" alt="Healthcare HR staffing software" loading="lazy"></div>
+            <div class="pfc-body"><small>HealthTech</small><h3>Healthcare HR</h3><p>Staffing, compliance and timesheets for healthcare agencies.</p><span class="pfc-go">Products page →</span></div>
+          </a>
+          <a class="pfc" href="https://4tikets.com/" target="_blank" rel="noopener">
+            <div class="pfc-media"><img src="assets/product-4tikets.jpg" alt="4tikets.com home page" loading="lazy"></div>
+            <div class="pfc-body"><small>Event ticketing</small><h3>4Tikets</h3><p>Create events, sell tickets online and scan passes at the gate.</p><span class="pfc-go">4tikets.com ↗</span></div>
+          </a>
+        </div>
       </div>
-      <div class="btn-row center" style="margin-top:28px" data-reveal><a class="btn btn--ghost" href="products.html">See all product details <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      <div class="wrap pflow-progress" aria-hidden="true"><span data-pflow-bar></span></div>
     </div>
   </section>
 
@@ -1059,6 +1067,7 @@
 
 <a class="wa-float" href="https://wa.me/917012733393?text=Hi%20Quadleo%2C%20I%27d%20like%20to%20discuss%20a%20project" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
 
-<script src="js/main.js?v=20261216" defer></script>
+<script src="js/main.js?v=20261217" defer></script>
+<script src="js/motion.js?v=20261217b" defer></script>
 </body>
 </html>
