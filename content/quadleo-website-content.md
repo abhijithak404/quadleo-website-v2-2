@@ -54,7 +54,7 @@ All text from the current Quadleo website (Home, Services, Products, About, Cont
 
 **Menu:** Home · Services · Products · About · Contact · button "Start a project"
 
-**Services menu:** AI & automation (New) · Websites · Ecommerce · Custom software & apps · Cloud & DevOps · SEO & marketing · Branding · Startup Launchpad · View all services · Talk to an engineer
+**Services menu:** AI & automation · Startup Launchpad · Websites · Ecommerce · Custom software & apps · Cloud & DevOps · SEO & marketing · Branding · View all services · Talk to an engineer
 
 **Products menu:** BillerQ · 2ndVahan · Cablenine · Healthcare HR · 4Tikets · View all products — "5 products, built and run by Quadleo"
 
@@ -75,7 +75,7 @@ Hero cards:
 |---|---|---|
 | Websites | Fast, secure sites with a CMS | UI/UX, SEO, React |
 | Mobile apps | Android & iOS for staff and customers | Flutter, Kotlin |
-| AI & automation (New) | Chatbots, document reading and smart automations | |
+| AI & automation | Chatbots, document reading and smart automations | |
 | Custom software | ERP, CRM and SaaS platforms | APIs, SaaS, Laravel |
 | Cloud & DevOps | Hosting, CI/CD and 24/7 servers | AWS, Docker |
 
@@ -87,7 +87,7 @@ Scrolling strip: Websites · Ecommerce · Custom software · Mobile apps · Clou
 - **Heading:** Everything your business runs on, from one team.
 - Text: Seven services, from your first website to AI and automation. Pick one, or let us run the whole product.
 
-**01 · AI & automation (New)**
+**01 · AI & automation**
 Put AI to work in your business: assistants that answer customers, tools that read documents for you, and automations that take repetitive work off your team.
 - AI chatbots and assistants for your website and WhatsApp
 - Document and invoice reading with data extraction
@@ -104,7 +104,17 @@ Demo chat ("Quadleo Assistant · Online"):
 - Assistant: Done. The receipt is on its way to your WhatsApp.
 - Chips: Reads invoices & forms · Searches your records · Automates follow-ups
 
-**02 · Website design & development**
+**02 · Startup Launchpad**
+We work as the launchpad for new startups and set up everything you need to go live, from concept to the launch.
+- Brand identity & logo
+- Website & landing page
+- MVP web or mobile app
+- Domain, email & cloud hosting
+- Launch marketing & SEO
+
+Button: Explore Startup Launchpad
+
+**03 · Website design & development**
 Fast, secure, responsive websites that rank well, with a CMS your team can actually use.
 - Corporate & business websites
 - Landing pages & portfolio sites
@@ -114,7 +124,7 @@ Fast, secure, responsive websites that rank well, with a CMS your team can actua
 
 Tools: React, Next.js, Tailwind, Figma · Demo: speed scores — 98 Speed, 100 SEO, 96 Access
 
-**03 · Custom software & mobile apps**
+**04 · Custom software & mobile apps**
 ERP, CRM, HRM and SaaS platforms with Android and iOS apps, built around how your business really works.
 - Enterprise software development
 - CRM, ERP & HRM solutions
@@ -125,7 +135,7 @@ ERP, CRM, HRM and SaaS platforms with Android and iOS apps, built around how you
 Tools: Laravel, Node.js, Flutter, Kotlin, Swift
 Demo "Field jobs · today": AMC visit — Ward 4 (Arun K., Done) · Router install (Sneha N., En route) · Complaint #2231 (Faris R., New) · Invoice batch · 412 (Auto-sent at 9:00, Sent) · Collections ₹21.4L
 
-**04 · Ecommerce, CMS & platforms**
+**05 · Ecommerce, CMS & platforms**
 Online stores and content platforms built for speed, payments and the stock behind them.
 - Stores on WooCommerce, Magento, Shopify or custom
 - CMS platforms: WordPress, OpenCart, Drupal
@@ -136,7 +146,7 @@ Online stores and content platforms built for speed, payments and the stock behi
 Tools: Shopify, WooCommerce, Magento, WordPress
 Demo alerts: New order · ₹2,450 (Payment captured via UPI) · Low stock: 3 left (Reorder suggested) · Order #1048 shipped (Customer notified on WhatsApp) · Subscription renewed (Monthly plan · auto-debit)
 
-**05 · Cloud hosting & DevOps**
+**06 · Cloud hosting & DevOps**
 Deployment, monitoring, backups and hardening, so your business runs without interruption.
 - Cloud hosting on AWS, Google Cloud and Azure
 - DevOps CI/CD pipelines
@@ -146,7 +156,7 @@ Deployment, monitoring, backups and hardening, so your business runs without int
 
 Tools: AWS, Google Cloud, Azure, Docker · Demo: Build → Test → Deploy pipeline
 
-**06 · SEO & digital marketing**
+**07 · SEO & digital marketing**
 Search, social and paid campaigns that bring the right people, reported in leads and sales.
 - SEO: on-page, off-page and technical
 - Social media management & content
@@ -156,7 +166,7 @@ Search, social and paid campaigns that bring the right people, reported in leads
 
 Tools: Google Ads, Meta Ads, Instagram · Demo: Page 1 Google rank · Leads tracked weekly
 
-**07 · Branding & creative**
+**08 · Branding & creative**
 A memorable identity and creative work that keeps your brand consistent everywhere.
 - Logo & brand identity
 - Marketing & advertising creatives
@@ -165,16 +175,6 @@ A memorable identity and creative work that keeps your brand consistent everywhe
 - 3D & AR visual assets
 
 Tools: Figma, Illustrator, Photoshop, Blender
-
-**08 · Startup Launchpad**
-We work as the launchpad for new startups and set up everything you need to go live, from concept to the launch.
-- Brand identity & logo
-- Website & landing page
-- MVP web or mobile app
-- Domain, email & cloud hosting
-- Launch marketing & SEO
-
-Button: Explore Startup Launchpad
 
 **Tools dock** — "Built with tools you can hire for, host and grow": React, Next.js, Laravel, Node.js, Flutter, Kotlin, Swift, WordPress, PostgreSQL, AWS, Docker, Figma
 
@@ -298,9 +298,9 @@ Send your requirements through the contact form, email info@quadleo.com or call 
 
 - **Headline:** Websites, apps, software and AI, from one team.
 - Text: Seven practices that work as one, now including AI and automation. The designers, engineers, AI developers, server admins and marketers on your project sit in the same office in Kozhikode.
-- Quick links: AI & automation (New) · 01 Websites · 02 Ecommerce · 03 Software & apps · 04 Cloud & DevOps · 05 SEO & marketing · 06 Branding
+- Quick links: AI & automation · 01 Websites · 02 Ecommerce · 03 Software & apps · 04 Cloud & DevOps · 05 SEO & marketing · 06 Branding
 
-### New — AI & automation
+### AI & automation
 
 **AI that works inside your business**
 Assistants that answer your customers, tools that read invoices and forms for you, and automations that take repetitive work off your team, built into the websites, apps and software you already use.
@@ -312,6 +312,19 @@ Assistants that answer your customers, tools that read invoices and forms for yo
 - Private by design: your data stays in your systems
 
 Tools: Python, TensorFlow, PyTorch, FastAPI, Pandas · Button: Talk about an AI project
+
+### Startup Launchpad
+
+**Startup Launchpad**
+Quadleo works as the launchpad for new startups. We set up everything you need to go from idea to launch — brand, website, product, hosting and marketing — and stay on as your tech team as you grow.
+- Idea and product planning workshops
+- Brand identity, logo and pitch-ready design
+- Website and landing page that brings in leads
+- MVP web or mobile app, built to grow
+- Domain, business email, cloud hosting and analytics
+- Launch marketing, SEO and social media
+
+Button: Launch your startup
 
 ### 01 — Websites
 
@@ -384,19 +397,6 @@ A memorable identity that tells your story and sets you apart — creative work 
 - 3D & AR visual assets
 
 Tools: Figma, Illustrator, Photoshop, Blender
-
-### Startup Launchpad (New)
-
-**Startup Launchpad**
-Quadleo works as the launchpad for new startups. We set up everything you need to go from idea to launch — brand, website, product, hosting and marketing — and stay on as your tech team as you grow.
-- Idea and product planning workshops
-- Brand identity, logo and pitch-ready design
-- Website and landing page that brings in leads
-- MVP web or mobile app, built to grow
-- Domain, business email, cloud hosting and analytics
-- Launch marketing, SEO and social media
-
-Button: Launch your startup
 
 ### Technology
 
@@ -565,7 +565,7 @@ Hospitals, pharma companies, hotels, retailers, professional bodies and public-s
 
 ### Enquiry form
 
-- What do you need help with? AI & automation · Website · Ecommerce · Custom software · Mobile app · Hosting & DevOps · SEO & marketing · Branding · Startup Launchpad · Product demo
+- What do you need help with? AI & automation · Startup Launchpad · Website · Ecommerce · Custom software · Mobile app · Hosting & DevOps · SEO & marketing · Branding · Product demo
 - Fields: First name * · Last name * · Phone * · Work email * · About your project * · Security code *
 - Note: We only use your details to reply to this enquiry.
 - Button: Send enquiry
@@ -593,7 +593,7 @@ Buttons: Start a project · Chat on WhatsApp · info@quadleo.com · +91 70127 33
 
 The software company behind your website, apps and platforms — built and supported from UL CyberPark, Kozhikode.
 
-- **Services:** AI & automation · Websites · Ecommerce & CMS · Custom software · Cloud & DevOps · SEO & marketing · Branding · Startup Launchpad
+- **Services:** AI & automation · Startup Launchpad · Websites · Ecommerce & CMS · Custom software · Cloud & DevOps · SEO & marketing · Branding
 - **Products:** BillerQ · 2ndVahan · Cablenine · Healthcare HR · 4Tikets
 - **Company:** About us · Our story · Industries · Clients · Contact
 - **Visit:** KSUM Center, UL CyberPark · Nellikode, Kozhikode, Kerala · info@quadleo.com · +91 70127 33393
