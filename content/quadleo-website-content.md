@@ -460,18 +460,16 @@ Match hospital manpower requests to qualified professionals. Staff register, app
 
 ### 4Tikets — event ticketing to the entry gate
 
-- Tags: Events · QR passes
+- Tags: Events · Ticket sales · Phone scanner
 - Website: https://4tikets.com/
 - Image: `assets/product-4tikets.jpg` (4tikets.com home page)
 - Buttons: Visit 4tikets.com · Plan your event
 
-Online registration and event management for conferences, expos and large events — delegate categories, accommodation, secure payments and QR-coded passes.
-- Online, offline and spot registration
-- Automatic QR tickets and badges
-- Access rules for sessions, seminars and meals
-- Role-based scanning app and live reports
-
-> This 4Tikets text is the old event registration copy and should be rewritten from the 4tikets.com features.
+An all-in-one ticketing platform for organisers and event-goers. Create an event, set up its tickets, take bookings online and follow every sale from one dashboard — for concerts, conferences, expos, sports, workshops and online events.
+- Venue and online events, from concerts and expos to webinars
+- General, VIP, Early Bird, Group and custom ticket types
+- Bookings, attendees, sales and payouts in one dashboard
+- Scan tickets at the gate with a phone — no scanner hardware
 
 ---
 
