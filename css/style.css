@@ -2180,3 +2180,5 @@ main > section.tech { height: 200vh; --tp: 0; background: #fff; overflow: clip; 
 .mega { top: calc(100% + 16px); }
 @media (max-width: 1023px) { .nav { display: flex; justify-content: space-between; height: 64px; } .brand { margin-left: 0; } }
 @media (max-width: 520px) { .nav { height: 60px; } .brand { margin-left: 0; } .brand img { height: 26px; } }
+/* Mobile menu button: brand gradient instead of black */
+.menu-toggle { background: var(--grad); box-shadow: 0 10px 22px -12px rgba(161, 12, 242, .7); }
