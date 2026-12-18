@@ -2197,3 +2197,6 @@ main > section.tech { height: 200vh; --tp: 0; background: #fff; overflow: clip; 
 .svx-flame.svx-d2 { animation-duration: .35s; }
 @keyframes svxFlame { from { transform: scaleY(.75); } to { transform: scaleY(1.12); } }
 @media (prefers-reduced-motion: reduce) { .svx-flame { animation: none; } }
+
+/* Website illustration: keep the score ring on its badge (its rotate() is in SVG coordinates) */
+.svx .svx-ring { transform-box: view-box; transform-origin: 0 0; }
