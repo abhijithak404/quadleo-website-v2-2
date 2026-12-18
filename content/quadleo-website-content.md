@@ -167,7 +167,7 @@ A memorable identity and creative work that keeps your brand consistent everywhe
 Tools: Figma, Illustrator, Photoshop, Blender
 
 **08 · Startup Launchpad**
-We work as the launchpad for new startups and set up everything you need to go live, from the brand to the first customers.
+We work as the launchpad for new startups and set up everything you need to go live, from concept to the launch.
 - Brand identity & logo
 - Website & landing page
 - MVP web or mobile app
