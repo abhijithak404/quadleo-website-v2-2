@@ -28,7 +28,41 @@
 ## Pages
 
 - [Home](https://www.quadleo.com/): overview, services, products, client reviews and FAQ
-- [Services](https://www.quadleo.com/services.html)
-- [Products](https://www.quadleo.com/products.html)
+- [Services](https://www.quadleo.com/services.html): the seven services in detail, technologies used, industries served and a services FAQ
+- [Products](https://www.quadleo.com/products.html): BillerQ, 2ndVahan, Cablenine, Healthcare HR and 4Tikets
 - [About](https://www.quadleo.com/about.html): company story, office and clients
 - [Contact](https://www.quadleo.com/contact.html): enquiry form, phone, WhatsApp and address
+
+## Technologies
+
+React, Flutter, Laravel, Node.js, WordPress, Shopify, WooCommerce, Magento, Docker, Kubernetes, AWS, Google Cloud, Azure and Figma.
+
+## Industries
+
+Retail and ecommerce, healthcare, real estate and construction, education, automotive, travel and hospitality, fintech and BFSI, restaurants, logistics, and government.
+
+## Common questions
+
+**What services does Quadleo offer?**
+Seven: AI and automation, website design and development, ecommerce and CMS, custom software and mobile apps, cloud hosting and DevOps, SEO and digital marketing, and branding and creative design. The whole team works from one office at UL CyberPark, Kozhikode, Kerala.
+
+**What AI solutions does Quadleo build?**
+AI chatbots and assistants for websites and WhatsApp, document and invoice reading with data extraction, smart search across your own files and records, workflow automation, AI features inside existing apps, and forecasts from business data. Your data stays in your own systems.
+
+**Which technologies does Quadleo use?**
+React, Flutter, Laravel, Node.js, WordPress, Shopify, WooCommerce, Docker and Kubernetes, hosted on AWS, Google Cloud or Azure. We pick well-supported tools so your product is easy to host, hire for and grow.
+
+**Does Quadleo build ecommerce websites?**
+Yes. We build online stores on WooCommerce, Magento, Shopify or a custom platform, plus marketplaces and subscription systems, with payment gateway integration and inventory and order management.
+
+**Can Quadleo build mobile apps and custom software?**
+Yes. We build Android, iOS and hybrid apps, CRM, ERP and HRM systems, SaaS platforms, enterprise software, and APIs that connect your existing systems.
+
+**Does Quadleo provide hosting and server management?**
+Yes. We set up cloud hosting on AWS, Google Cloud or Azure, build CI/CD pipelines, handle backups, recovery and security hardening, and monitor and manage servers 24/7.
+
+**Does Quadleo offer SEO and digital marketing?**
+Yes: on-page, off-page and technical SEO, social media management, Google Ads and Meta Ads, online reputation management, and monthly reports on leads and revenue.
+
+**Which industries and countries does Quadleo work with?**
+We have built for retail, healthcare, real estate, education, automotive, travel, fintech, restaurants, logistics and the public sector, with 200+ projects for clients in India, the UAE, Ireland, Brunei and Cameroon.
