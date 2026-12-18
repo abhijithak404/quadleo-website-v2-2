@@ -2182,3 +2182,12 @@ main > section.tech { height: 200vh; --tp: 0; background: #fff; overflow: clip; 
 @media (max-width: 520px) { .nav { height: 60px; } .brand { margin-left: 0; } .brand img { height: 26px; } }
 /* Mobile menu button: brand gradient instead of black */
 .menu-toggle { background: var(--grad); box-shadow: 0 10px 22px -12px rgba(161, 12, 242, .7); }
+/* About us (home): the floating tiles are desktop-only; on phones and with reduced motion
+   they covered the text, because .ctile--info/.ctile--logo set display:grid after the hide rule */
+@media (max-width: 1023px) {
+  .converge { height: auto; }
+  .converge-sticky { position: relative; height: auto; padding: 88px 0; display: grid; gap: 36px; }
+  .converge .ctile, .converge .ctile--info, .converge .ctile--logo { display: none; }
+  .converge-strip { display: flex; max-width: 640px; margin-inline: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .converge .ctile, .converge .ctile--info, .converge .ctile--logo { display: none; } }
