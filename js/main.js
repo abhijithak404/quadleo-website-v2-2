@@ -454,6 +454,25 @@
       }), { threshold: 0.2, rootMargin: "0px 0px -8% 0px" });
       svFeats.forEach((f) => svIO.observe(f));
     }
+    // stacked cards: the card underneath shrinks and fades back as the next one slides over it
+    const stackOn = () => window.matchMedia("(min-width: 901px) and (min-height: 640px)").matches && !reduce;
+    let svQueued = false;
+    const svDraw = () => {
+      svQueued = false;
+      const on = stackOn();
+      svFeats.forEach((f, i) => {
+        const next = svFeats[i + 1];
+        if (!on || !next) { f.style.transform = f.style.opacity = ""; return; }
+        const top = parseFloat(getComputedStyle(f).top) || 0;
+        const q = Math.min(1, Math.max(0, 1 - (next.getBoundingClientRect().top - top) / f.offsetHeight));
+        f.style.transform = q > 0 ? `scale(${(1 - q * 0.06).toFixed(4)})` : "";
+        f.style.opacity = q > 0 ? (1 - q * 0.4).toFixed(3) : "";
+      });
+    };
+    const svQueue = () => { if (!svQueued) { svQueued = true; requestAnimationFrame(svDraw); } };
+    window.addEventListener("scroll", svQueue, { passive: true });
+    window.addEventListener("resize", svQueue);
+    svDraw();
   }
 
   /* ---------- Home products: pinned 3D card row ---------- */
@@ -485,4 +504,23 @@
     window.addEventListener("resize", pfQueue);
     pfDraw();
   }
+})();
+
+/* Technology section: logos gather around the big word as you scroll */
+(() => {
+  const tech = document.querySelector("[data-tech]");
+  if (!tech || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const clamp = (v) => Math.min(1, Math.max(0, v));
+  const easeOut = (t) => 1 - Math.pow(1 - t, 3);
+  let raf = 0;
+  const update = () => {
+    raf = 0;
+    const r = tech.getBoundingClientRect(), vh = window.innerHeight;
+    const tp = clamp((-r.top / Math.max(1, tech.offsetHeight - vh)) * 1.25 + 0.05);
+    tech.style.setProperty("--tp", easeOut(tp).toFixed(4));
+  };
+  const req = () => { if (!raf) raf = requestAnimationFrame(update); };
+  addEventListener("scroll", req, { passive: true });
+  addEventListener("resize", req);
+  update();
 })();
