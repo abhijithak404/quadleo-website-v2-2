@@ -16,6 +16,7 @@
 - [Cloud hosting & DevOps](https://www.quadleo.com/services.html#cloud): AWS, Azure and Google Cloud hosting, CI/CD and 24/7 server management.
 - [SEO & digital marketing](https://www.quadleo.com/services.html#marketing): SEO, social media, Google Ads and Meta Ads.
 - [Branding & creative design](https://www.quadleo.com/services.html#branding): logos, brand identity, creatives, packaging and 3D visuals.
+- [Startup Launchpad](https://www.quadleo.com/services.html#startup): Quadleo works as a launchpad for new startups and sets up everything they need to launch: product planning, brand identity, website, MVP web or mobile app, domain, business email and cloud hosting, and launch marketing and SEO, then stays on as their tech team.
 
 ## Products (built and run by Quadleo)
 
@@ -28,7 +29,7 @@
 ## Pages
 
 - [Home](https://www.quadleo.com/): overview, services, products, client reviews and FAQ
-- [Services](https://www.quadleo.com/services.html): the seven services in detail, technologies used, industries served and a services FAQ
+- [Services](https://www.quadleo.com/services.html): the eight services in detail, technologies used, industries served and a services FAQ
 - [Products](https://www.quadleo.com/products.html): BillerQ, 2ndVahan, Cablenine, Healthcare HR and 4Tikets
 - [About](https://www.quadleo.com/about.html): company story, office and clients
 - [Contact](https://www.quadleo.com/contact.html): enquiry form, phone, WhatsApp and address
@@ -44,7 +45,7 @@ Retail and ecommerce, healthcare, real estate and construction, education, autom
 ## Common questions
 
 **What services does Quadleo offer?**
-Seven: AI and automation, website design and development, ecommerce and CMS, custom software and mobile apps, cloud hosting and DevOps, SEO and digital marketing, and branding and creative design. The whole team works from one office at UL CyberPark, Kozhikode, Kerala.
+Eight: AI and automation, website design and development, ecommerce and CMS, custom software and mobile apps, cloud hosting and DevOps, SEO and digital marketing, branding and creative design, and a Startup Launchpad that sets up everything a new startup needs to launch. The whole team works from one office at UL CyberPark, Kozhikode, Kerala.
 
 **What AI solutions does Quadleo build?**
 AI chatbots and assistants for websites and WhatsApp, document and invoice reading with data extraction, smart search across your own files and records, workflow automation, AI features inside existing apps, and forecasts from business data. Your data stays in your own systems.

@@ -54,7 +54,7 @@ All text from the current Quadleo website (Home, Services, Products, About, Cont
 
 **Menu:** Home · Services · Products · About · Contact · button "Start a project"
 
-**Services menu:** AI & automation (New) · Websites · Ecommerce · Custom software & apps · Cloud & DevOps · SEO & marketing · Branding · View all services · Talk to an engineer
+**Services menu:** AI & automation (New) · Websites · Ecommerce · Custom software & apps · Cloud & DevOps · SEO & marketing · Branding · Startup Launchpad · View all services · Talk to an engineer
 
 **Products menu:** BillerQ · 2ndVahan · Cablenine · Healthcare HR · 4Tikets · View all products — "5 products, built and run by Quadleo"
 
@@ -165,6 +165,16 @@ A memorable identity and creative work that keeps your brand consistent everywhe
 - 3D & AR visual assets
 
 Tools: Figma, Illustrator, Photoshop, Blender
+
+**08 · Startup Launchpad**
+We work as the launchpad for new startups and set up everything you need to go live, from the brand to the first customers.
+- Brand identity & logo
+- Website & landing page
+- MVP web or mobile app
+- Domain, email & cloud hosting
+- Launch marketing & SEO
+
+Button: Explore Startup Launchpad
 
 **Tools dock** — "Built with tools you can hire for, host and grow": React, Next.js, Laravel, Node.js, Flutter, Kotlin, Swift, WordPress, PostgreSQL, AWS, Docker, Figma
 
@@ -375,6 +385,19 @@ A memorable identity that tells your story and sets you apart — creative work 
 
 Tools: Figma, Illustrator, Photoshop, Blender
 
+### Startup Launchpad (New)
+
+**Startup Launchpad**
+Quadleo works as the launchpad for new startups. We set up everything you need to go from idea to launch — brand, website, product, hosting and marketing — and stay on as your tech team as you grow.
+- Idea and product planning workshops
+- Brand identity, logo and pitch-ready design
+- Website and landing page that brings in leads
+- MVP web or mobile app, built to grow
+- Domain, business email, cloud hosting and analytics
+- Launch marketing, SEO and social media
+
+Button: Launch your startup
+
 ### Technology
 
 **Built on tools you can trust.**
@@ -570,7 +593,7 @@ Buttons: Start a project · Chat on WhatsApp · info@quadleo.com · +91 70127 33
 
 The software company behind your website, apps and platforms — built and supported from UL CyberPark, Kozhikode.
 
-- **Services:** AI & automation · Websites · Ecommerce & CMS · Custom software · Cloud & DevOps · SEO & marketing · Branding
+- **Services:** AI & automation · Websites · Ecommerce & CMS · Custom software · Cloud & DevOps · SEO & marketing · Branding · Startup Launchpad
 - **Products:** BillerQ · 2ndVahan · Cablenine · Healthcare HR · 4Tikets
 - **Company:** About us · Our story · Industries · Clients · Contact
 - **Visit:** KSUM Center, UL CyberPark · Nellikode, Kozhikode, Kerala · info@quadleo.com · +91 70127 33393

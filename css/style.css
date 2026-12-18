@@ -2191,3 +2191,9 @@ main > section.tech { height: 200vh; --tp: 0; background: #fff; overflow: clip; 
   .converge-strip { display: flex; max-width: 640px; margin-inline: auto; }
 }
 @media (prefers-reduced-motion: reduce) { .converge .ctile, .converge .ctile--info, .converge .ctile--logo { display: none; } }
+
+/* Startup Launchpad illustration: flickering rocket flame */
+.svx-flame { transform-box: fill-box; transform-origin: 50% 0; animation: svxFlame .45s ease-in-out infinite alternate; }
+.svx-flame.svx-d2 { animation-duration: .35s; }
+@keyframes svxFlame { from { transform: scaleY(.75); } to { transform: scaleY(1.12); } }
+@media (prefers-reduced-motion: reduce) { .svx-flame { animation: none; } }
