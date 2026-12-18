@@ -79,7 +79,7 @@ Hero cards:
 | Custom software | ERP, CRM and SaaS platforms | APIs, SaaS, Laravel |
 | Cloud & DevOps | Hosting, CI/CD and 24/7 servers | AWS, Docker |
 
-Scrolling strip: Websites · Ecommerce · Custom software · Mobile apps · Cloud & DevOps · SEO & marketing · Branding · SaaS products
+Scrolling strip: Startup Launchpad · Websites · Ecommerce · Custom software · Mobile apps · Cloud & DevOps · SEO & marketing · Branding · SaaS products
 
 ### Services
 
