@@ -2160,3 +2160,23 @@ main > section.tech { height: 200vh; --tp: 0; background: #fff; overflow: clip; 
   .tech__pin { position: relative; height: 80vh; }
   .tech__word, .tech__pill, .tech__sub { opacity: 1; }
 }
+
+/* =========================================================
+   NAVBAR — regular full-width top bar
+   ========================================================= */
+.site-header { inset: 0 0 auto; background: rgba(255, 255, 255, .94); -webkit-backdrop-filter: saturate(1.5) blur(14px); backdrop-filter: saturate(1.5) blur(14px);
+  border-bottom: 1px solid rgba(17, 19, 23, .08); pointer-events: auto; }
+.site-header.is-hidden { transform: none; }
+.site-header > .wrap { max-width: calc(var(--wrap) + var(--gutter) * 2); padding-inline: var(--gutter); }
+.nav { height: 72px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none;
+  grid-template-columns: auto 1fr auto; gap: 32px; }
+.brand { margin-left: 0; }
+.brand img { height: 30px; }
+.nav-links { justify-self: center; gap: 4px; }
+.nav-link { height: 40px; padding: 0 12px; border-radius: 10px; font-size: 15px; color: #41444c; }
+.nav-link:hover, .nav-item.is-open > .nav-link { background: #f5f0fa; color: var(--ink); }
+.nav-link[aria-current="page"] { color: var(--purple-deep); font-weight: 600; }
+.nav-cta .btn { min-height: 42px; padding: 0 20px; border-radius: 10px; font-size: 14.5px; }
+.mega { top: calc(100% + 16px); }
+@media (max-width: 1023px) { .nav { display: flex; justify-content: space-between; height: 64px; } .brand { margin-left: 0; } }
+@media (max-width: 520px) { .nav { height: 60px; } .brand { margin-left: 0; } .brand img { height: 26px; } }
