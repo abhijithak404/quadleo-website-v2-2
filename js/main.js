@@ -475,6 +475,95 @@
     svDraw();
   }
 
+  /* ---------- Home services: side pager for the stacked cards ---------- */
+  const svpList = $(".sv-feats");
+  const svpCards = svpList ? $$("[data-feat]", svpList) : [];
+  if (svpCards.length > 1) {
+    const names = { ai: "AI & automation", launch: "Startup Launchpad", web: "Websites", shop: "Ecommerce",
+      app: "Software & apps", cloud: "Cloud & DevOps", grow: "SEO & marketing", brand: "Branding" };
+    const pad = (n) => String(n).padStart(2, "0");
+    const nav = document.createElement("nav");
+    nav.className = "svp";
+    nav.setAttribute("aria-label", "Services");
+    const count = document.createElement("div");
+    count.className = "svp-count";
+    count.setAttribute("aria-hidden", "true");
+    const roll = document.createElement("span");
+    roll.className = "svp-roll";
+    svpCards.forEach((_, i) => { const b = document.createElement("b"); b.textContent = pad(i + 1); roll.appendChild(b); });
+    const of = document.createElement("i");
+    of.textContent = "/" + pad(svpCards.length);
+    count.append(roll, of);
+    const list = document.createElement("ol");
+    list.className = "svp-list";
+    const dots = svpCards.map((c, i) => {
+      const h = $("h3", c);
+      const label = names[c.dataset.svc] || (h ? h.textContent.trim() : "Service " + (i + 1));
+      const li = document.createElement("li");
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "svp-dot";
+      btn.setAttribute("aria-label", label);
+      const tip = document.createElement("span");
+      tip.className = "svp-tip";
+      tip.setAttribute("aria-hidden", "true");
+      tip.textContent = label;
+      btn.appendChild(tip);
+      li.appendChild(btn);
+      list.appendChild(li);
+      btn.addEventListener("click", () => {
+        // a pinned card reports its sticky spot, so work out its place from the cards before it
+        const gap = parseFloat(getComputedStyle(svpList).rowGap) || 0;
+        let y = svpList.getBoundingClientRect().top + window.scrollY;
+        for (let j = 0; j < i; j++) y += svpCards[j].offsetHeight + gap;
+        const top = parseFloat(getComputedStyle(svpCards[i]).top) || 96;
+        window.scrollTo({ top: y - top, behavior: "smooth" });
+      });
+      return btn;
+    });
+    const bar = document.createElement("div");
+    bar.className = "svp-bar";
+    bar.setAttribute("aria-hidden", "true");
+    bar.appendChild(document.createElement("span"));
+    nav.append(count, list, bar);
+    document.body.appendChild(nav);
+
+    const svpOn = () => window.matchMedia("(min-width: 1100px) and (min-height: 640px)").matches && !reduce;
+    let cur = -1;
+    let svpQ = false;
+    const svpDraw = () => {
+      svpQ = false;
+      // only when the pager fits in the margin beside the cards
+      const room = window.innerWidth - svpList.getBoundingClientRect().right;
+      if (!svpOn() || room < nav.offsetWidth + (parseFloat(getComputedStyle(nav).right) || 0) + 10) { nav.classList.remove("is-on"); return; }
+      const vh = window.innerHeight;
+      const box = svpList.getBoundingClientRect();
+      nav.classList.toggle("is-on", box.top < vh * 0.55 && box.bottom > vh * 0.6);
+      let i = 0;
+      svpCards.forEach((c, k) => { if (c.getBoundingClientRect().top < vh * 0.5) i = k; });
+      const first = svpCards[0].getBoundingClientRect().top;
+      const last = svpCards[svpCards.length - 1].getBoundingClientRect().top;
+      const done = Math.min(1, Math.max(0, (vh * 0.5 - first) / ((last - first) || 1)));
+      nav.style.setProperty("--p", done.toFixed(4));
+      if (i !== cur) {
+        cur = i;
+        nav.style.setProperty("--i", i);
+        dots.forEach((d, k) => {
+          d.classList.toggle("is-active", k === i);
+          d.classList.toggle("is-past", k < i);
+          if (k === i) d.setAttribute("aria-current", "step"); else d.removeAttribute("aria-current");
+        });
+        nav.classList.remove("is-flash");
+        void nav.offsetWidth;
+        nav.classList.add("is-flash");
+      }
+    };
+    const svpQueue = () => { if (!svpQ) { svpQ = true; requestAnimationFrame(svpDraw); } };
+    window.addEventListener("scroll", svpQueue, { passive: true });
+    window.addEventListener("resize", svpQueue);
+    svpDraw();
+  }
+
   /* ---------- Home products: pinned 3D card row ---------- */
   const pfSec = $("[data-pflow]");
   if (pfSec) {
