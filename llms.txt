@@ -25,12 +25,13 @@
 - [Cablenine](https://cablenine.com/): spot billing and collections for local cable TV operators.
 - [Healthcare HR](https://www.quadleo.com/products.html#healthcare-hr): staffing, document checks and timesheets for healthcare staffing agencies.
 - [4Tikets](https://4tikets.com/): all-in-one event ticketing platform to create events, sell tickets online, manage bookings and scan QR tickets at the entry gate.
+- [Personal Accounts Manager](https://personal-accounts-manager.vercel.app/): income, expenses and approvals across regions; accountants record on the web and approvers decide from a phone, even offline, with separate books for Oman and India, tax reports and an audit log.
 
 ## Pages
 
 - [Home](https://www.quadleo.com/): overview, services, products, client reviews and FAQ
 - [Services](https://www.quadleo.com/services.html): the eight services in detail, technologies used, industries served and a services FAQ
-- [Products](https://www.quadleo.com/products.html): BillerQ, 2ndVahan, Cablenine, Healthcare HR and 4Tikets
+- [Products](https://www.quadleo.com/products.html): BillerQ, 2ndVahan, Cablenine, Healthcare HR, 4Tikets and Personal Accounts Manager
 - [About](https://www.quadleo.com/about.html): company story, office and clients
 - [Contact](https://www.quadleo.com/contact.html): enquiry form, phone, WhatsApp and address
 

@@ -44,7 +44,7 @@ All text from the current Quadleo website (Home, Services, Products, About, Cont
 |---|---|---|
 | Home | Quadleo Techno Solutions \| Websites, Apps, Software & AI Development in Kozhikode, Kerala | Quadleo designs and builds websites, mobile apps, custom software and AI solutions from UL CyberPark, Kozhikode: 200+ projects for clients in India, the UAE, Ireland, Brunei and Cameroon. |
 | Services | Services — AI, Websites, Software, Apps, Cloud, SEO & Branding \| Quadleo | AI and automation, website design, ecommerce, custom software and mobile apps, cloud hosting and DevOps, SEO and branding: seven practices, one team in Kozhikode, Kerala. |
-| Products | Products — BillerQ, 2ndVahan, Cablenine, Healthcare HR & 4Tikets \| Quadleo | SaaS products built and run by Quadleo: BillerQ billing & CRM, 2ndVahan dealer management, Cablenine cable TV billing, Healthcare HR and 4Tikets event ticketing. |
+| Products | Products — BillerQ, 2ndVahan, Cablenine, Healthcare HR, 4Tikets & Personal Accounts \| Quadleo | SaaS products built and run by Quadleo: BillerQ billing & CRM, 2ndVahan dealer management, Cablenine cable TV billing, Healthcare HR, 4Tikets event ticketing and Personal Accounts Manager. |
 | About | About Quadleo Techno Solutions — Software Company at UL CyberPark, Kozhikode | How Quadleo grew from an apartment start-up into a software company at UL CyberPark, Kozhikode, serving clients across India, the Gulf, Europe and Africa. |
 | Contact | Contact Quadleo — Start a Project \| Kozhikode, Kerala | Tell us about your website, app or software project. Call +91 70127 33393, email info@quadleo.com or visit us at UL CyberPark, Kozhikode. |
 
@@ -56,7 +56,7 @@ All text from the current Quadleo website (Home, Services, Products, About, Cont
 
 **Services menu:** AI & automation · Startup Launchpad · Websites · Ecommerce · Custom software & apps · Cloud & DevOps · SEO & marketing · Branding · View all services · Talk to an engineer
 
-**Products menu:** BillerQ · 2ndVahan · Cablenine · Healthcare HR · 4Tikets · View all products — "5 products, built and run by Quadleo"
+**Products menu:** BillerQ · 2ndVahan · Cablenine · Healthcare HR · 4Tikets · Personal Accounts Manager · View all products — "6 products, built and run by Quadleo"
 
 ---
 
@@ -213,6 +213,7 @@ Websites · Mobile apps · Custom software · Cloud · Branding — "Websites, m
 | Cablenine | Cable TV billing | Spot billing and collections for local cable operators. | https://cablenine.com/ |
 | Healthcare HR | HealthTech | Staffing, compliance and timesheets for healthcare agencies. | Products page |
 | 4Tikets | Event ticketing | Create events, sell tickets online and scan passes at the gate. | https://4tikets.com/ |
+| Personal Accounts Manager | Finance & approvals | Record income and expenses on the web, approve from your phone. | https://personal-accounts-manager.vercel.app/ |
 
 Link: See all product details
 
@@ -282,7 +283,7 @@ Yes. We build AI chatbots and assistants for websites and WhatsApp, document and
 We have delivered 200+ projects for clients in India, the UAE, Ireland, Brunei and Cameroon.
 
 **What products has Quadleo built?**
-We build and run our own SaaS products: BillerQ (billing and CRM for subscription businesses), 2ndVahan (used-vehicle dealer management), Cablenine (spot billing for cable TV operators), Healthcare HR (staffing and timesheets for healthcare agencies) and 4Tikets (event ticketing: create events, sell tickets online and scan QR passes, at 4tikets.com).
+We build and run our own SaaS products: BillerQ (billing and CRM for subscription businesses), 2ndVahan (used-vehicle dealer management), Cablenine (spot billing for cable TV operators), Healthcare HR (staffing and timesheets for healthcare agencies), 4Tikets (event ticketing: create events, sell tickets online and scan QR passes, at 4tikets.com) and Personal Accounts Manager (income, expenses and mobile approvals across regions).
 
 **Does Quadleo look after websites and apps after launch?**
 Yes. The same team that builds your software hosts and maintains it, with cloud hosting on AWS, Azure and Google Cloud, DevOps and 24/7 server monitoring.
@@ -425,8 +426,8 @@ Retail & ecommerce · Healthcare & wellness · Real estate & construction · Edu
 
 ### Hero
 
-- **Headline:** Five products, built and run by Quadleo.
-- Text: SaaS for billing, vehicle dealers, cable operators, healthcare staffing and events — used every day by businesses in India and abroad, and customisable for yours.
+- **Headline:** Six products, built and run by Quadleo.
+- Text: SaaS for billing, vehicle dealers, cable operators, healthcare staffing, events and personal accounts — built for businesses in India and abroad, and customisable for yours.
 - Buttons: Book a product demo · Start with BillerQ
 
 ### BillerQ — billing & CRM for subscription businesses
@@ -493,6 +494,20 @@ An all-in-one ticketing platform for organisers and event-goers. Create an event
 - General, VIP, Early Bird, Group and custom ticket types
 - Bookings, attendees, sales and payouts in one dashboard
 - Scan tickets at the gate with a phone — no scanner hardware
+
+### Personal Accounts Manager — income, expenses and approvals
+
+- Tags: Finance · Approvals · Web & mobile
+- Website: https://personal-accounts-manager.vercel.app/ (menu, footer and buttons open this for now)
+- Image: `assets/product-personal-accounts.jpg`
+- Buttons: Open the website · Ask for a demo
+
+Accountants record income and expenses on the web with the bill attached, and the right person approves from their phone, even offline. Oman and India each keep their own currency, books and reports.
+- Approval limits by amount, with offline decisions that sync later
+- Separate books for each region, with exchange gain and loss
+- GST, TDS and ITR reports for India
+- Bill scanning, bank matching and a full audit log
+- Export to Excel, CSV, PDF and Tally; English and Arabic
 
 ---
 
@@ -594,7 +609,7 @@ Buttons: Start a project · Chat on WhatsApp · info@quadleo.com · +91 70127 33
 The software company behind your website, apps and platforms — built and supported from UL CyberPark, Kozhikode.
 
 - **Services:** AI & automation · Startup Launchpad · Websites · Ecommerce & CMS · Custom software · Cloud & DevOps · SEO & marketing · Branding
-- **Products:** BillerQ · 2ndVahan · Cablenine · Healthcare HR · 4Tikets
+- **Products:** BillerQ · 2ndVahan · Cablenine · Healthcare HR · 4Tikets · Personal Accounts Manager
 - **Company:** About us · Our story · Industries · Clients · Contact
 - **Visit:** KSUM Center, UL CyberPark · Nellikode, Kozhikode, Kerala · info@quadleo.com · +91 70127 33393
 - © 2026 Quadleo Techno Solutions Pvt Ltd. All rights reserved. · Made in Kozhikode, Kerala
@@ -611,5 +626,6 @@ The software company behind your website, apps and platforms — built and suppo
 | 2ndVahan | `assets/product-2ndvahan.webp` |
 | Healthcare HR | `assets/product-healthcare-hr.webp` |
 | 4Tikets | `assets/product-4tikets.jpg` |
+| Personal Accounts Manager | `assets/product-personal-accounts.jpg` |
 | Testimonial photos | `assets/img/avatar-1.jpg` … `avatar-6.jpg` |
 | Client logos (24) | `assets/clients/` |

@@ -2247,3 +2247,6 @@ main > section.tech { height: 200vh; --tp: 0; background: #fff; overflow: clip; 
 .svp-bar span { display: block; height: 100%; background: var(--grad); transform-origin: 50% 0; transform: scaleY(var(--p, 0)); }
 
 @media (max-width: 1099px), (max-height: 639px), (prefers-reduced-motion: reduce) { .svp { display: none; } }
+
+/* Home products: six cards, same scroll pace per card as before */
+@media (min-width: 1000px) and (prefers-reduced-motion: no-preference) { main > section.pflow-sec { height: 425vh; } }

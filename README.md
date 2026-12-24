@@ -7,7 +7,7 @@ Plain HTML, CSS and JavaScript — no build step, no framework.
 |---|---|
 | `index.html` | Hero with a fanned deck of work cards (reveals from a pile, collapses into a stack on scroll), scroll-spread team tiles, services bento with live mini UIs and tools dock, big scrolling text band, products scroll story, process, stats, testimonial card deck, client marquee, CTA |
 | `services.html` | Six service practices with tools used, technology fan carousel, industries |
-| `products.html` | BillerQ, 2ndVahan, Cablenine, Healthcare HR, Event Ticketing |
+| `products.html` | BillerQ, 2ndVahan, Cablenine, Healthcare HR, 4Tikets, Personal Accounts Manager |
 | `about.html` | Story (4 chapters), why Quadleo, office, clients |
 | `contact.html` | Contact details, enquiry form, what happens next |
 
