@@ -2248,5 +2248,26 @@ main > section.tech { height: 200vh; --tp: 0; background: #fff; overflow: clip; 
 
 @media (max-width: 1099px), (max-height: 639px), (prefers-reduced-motion: reduce) { .svp { display: none; } }
 
-/* Home products: six cards, same scroll pace per card as before */
-@media (min-width: 1000px) and (prefers-reduced-motion: no-preference) { main > section.pflow-sec { height: 425vh; } }
+/* Home products: seven cards, same scroll pace per card as before */
+@media (min-width: 1000px) and (prefers-reduced-motion: no-preference) { main > section.pflow-sec { height: 490vh; } }
+
+/* Device mockup: laptop with a phone in front. Sizes follow the mockup's own width (cqw). */
+.dmock { position: relative; isolation: isolate; width: 100%; container-type: inline-size; }
+.dmock-screen { margin: 0 5cqw 0 14cqw; padding: 1.5cqw 1.5cqw 1.9cqw; border-radius: 2.6cqw 2.6cqw 0 0; background: #15171d; box-shadow: inset 0 0 0 .25cqw #3a3e49; }
+.dmock .dmock-screen img { display: block; width: 100%; height: auto; aspect-ratio: 1280 / 800; object-fit: cover; object-position: top; border-radius: 1.2cqw; transform: none; }
+.dmock-base { position: relative; margin-left: 9cqw; height: 2.7cqw; border-radius: .5cqw .5cqw 2.6cqw 2.6cqw; background: linear-gradient(180deg, #f1f3f7 0%, #c5cad5 55%, #949bab 100%); box-shadow: 0 3.4cqw 4.6cqw -2cqw rgba(8, 16, 46, .6); }
+.dmock-base::before { content: ""; position: absolute; left: 50%; top: 0; width: 15cqw; height: 1.1cqw; translate: -50% 0; border-radius: 0 0 1cqw 1cqw; background: #a9afbd; }
+.dmock-phone { position: absolute; left: 0; bottom: -2.4cqw; width: 18.4cqw; padding: .62cqw; border-radius: 3.1cqw; background: #07080b; box-shadow: 0 0 0 .22cqw #8d94a3, 0 0 0 .34cqw #3b404c, 0 2.6cqw 4.4cqw -.8cqw rgba(8, 16, 46, .6); transition: translate .6s var(--ease); }
+.dmock-phone::before, .dmock-phone::after { content: ""; position: absolute; z-index: -1; width: .5cqw; border-radius: .3cqw; background: #767d8c; }
+.dmock-phone::before { left: -.62cqw; top: 8.2cqw; height: 2.6cqw; box-shadow: 0 3.5cqw 0 #767d8c; }
+.dmock-phone::after { right: -.62cqw; top: 9.6cqw; height: 4.4cqw; }
+.dmock-view { position: relative; aspect-ratio: 9 / 19.5; overflow: hidden; border-radius: 2.5cqw; background: #fff; }
+.dmock-view::before { content: ""; display: block; aspect-ratio: 180 / 26; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 26'%3E%3Ctext x='31' y='18' font-family='-apple-system,Segoe UI,Arial,sans-serif' font-size='11.5' font-weight='700' text-anchor='middle' fill='%230d1b3e'%3E9:41%3C/text%3E%3Crect x='61' y='5' width='58' height='16' rx='8' fill='%23000'/%3E%3Cg fill='%230d1b3e'%3E%3Crect x='131' y='14' width='2.4' height='4' rx='.8'/%3E%3Crect x='134.6' y='12' width='2.4' height='6' rx='.8'/%3E%3Crect x='138.2' y='9.6' width='2.4' height='8.4' rx='.8'/%3E%3Crect x='147' y='10.6' width='12' height='6' rx='1.4'/%3E%3Crect x='162.6' y='11.8' width='1.6' height='3.6' rx='.8'/%3E%3C/g%3E%3Crect x='145.4' y='9' width='16' height='9.2' rx='2.8' fill='none' stroke='%230d1b3e'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
+.dmock-view::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3.1%; background: linear-gradient(#0d1b3e, #0d1b3e) center / 36% .3cqw no-repeat, #fafbfe; }
+.dmock .dmock-view img { display: block; width: 100%; height: auto; aspect-ratio: 462 / 1000; border-radius: 0; transform: none; }
+.photo--device, .pfc-media--device { display: grid; place-items: center; background: linear-gradient(140deg, #0d1b4c 0%, #2a5bd7 58%, #63b946 125%); }
+.photo--device { padding: 6%; }
+.pfc-media--device { padding: 0 24px; }
+.pfc:hover .pfc-media--device img { transform: none; }
+a.photo--device:hover .dmock-phone, .pfc:hover .dmock-phone { translate: 0 -1.6cqw; }
+@media (prefers-reduced-motion: reduce) { .dmock-phone { transition: none; } }
